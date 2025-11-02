@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UTS Logika Matematika</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background-color: #c15f5f;
+    }
+    h1 {
+      color: #1a3856;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input {
+      padding: 5px;
+      margin-top: 5px;
+      width: 200px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 8px 16px;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    #hasil {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>UTS Logika Matematika</h1>
+  <p><strong>NIM:</strong> 256612003</p>
+  <p><strong>Nama:</strong> Nadjia febrianti</p>
+  <p><strong>Kelas:</strong> TI-S1</p>
+  <p><strong>Dosen:</strong> Iin Sholihin</p>
+  <p><strong>Kampus:</strong> Universitas masoem</p>
+
+  <hr />
+
+  <label for="emas">Jumlah Emas (gram):</label>
+  <input type="number" id="emas" placeholder="Contoh: 90" />
+
+  <label for="haul">Lama Kepemilikan (tahun):</label>
+  <input type="number" id="haul" placeholder="Contoh: 1" />
+
+  <button onclick="cekZakat()">Cek Status Zakat</button>
+
+  <div id="hasil"></div>
+
+  <script>
+    function cekZakat() {
+      const emas = parseFloat(document.getElementById("emas").value);
+      const haul = parseFloat(document.getElementById("haul").value);
+      const hasil = document.getElementById("hasil");
+
+      if (emas >= 85 && haul >= 1) {
+        hasil.textContent = "Wajib Zakat";
+      } else {
+        hasil.textContent = "Tidak Wajib Zakat";
+      }
+    }
+  </script>
+</body>
+</html>
